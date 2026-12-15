@@ -21,6 +21,5 @@ jobs:
       - uses: Homebrew/actions/setup-homebrew@main
       - name: Tap, install and test
         run: |
-          brew tap recololabs/tap "$PWD"
           brew install recololabs/tap/recolo
           brew test recololabs/tap/recolo

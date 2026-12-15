@@ -1,7 +1,7 @@
 class Recolo < Formula
   desc "Self-improving memory for coding agents"
   homepage "https://recolo.sh"
-  version "0.1.4"
+  version "0.1.5"
   license "All rights reserved"
 
   base_url = "https://github.com/RecoloLabs/recolo/releases/download/v#{version}"
@@ -9,19 +9,19 @@ class Recolo < Formula
   on_macos do
     if Hardware::CPU.arm?
       url "#{base_url}/recolo_darwin_arm64.tar.gz"
-      sha256 "c37f28db659f28da8c36b4a0df4bfada120cace182adc23433952f2b5ecbe05c"
+      sha256 "e5fd9b952074e3c23e8618f5ad871ac7ad4d8441892310bb70cfb58d708c5c35"
     else
       url "#{base_url}/recolo_darwin_amd64.tar.gz"
-      sha256 "5164f7995df4a7362d1cf10dcfa822b70c990c6b53ab333464e7b881ada679a7"
+      sha256 "ebe05a4c5e021f3557013d8a421ab19a6ea0f019cfbab483c68a8075cc289620"
     end
   end
   on_linux do
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
       url "#{base_url}/recolo_linux_arm64.tar.gz"
-      sha256 "7b0d632455f7560c0df7467a4e0c4f2971f345a82386846e1f3eef783a8c76bd"
+      sha256 "ad851e3ec4eb67cb5cd3e5cca8842371db95cdc8d8b2557c6b7b826cb31f2c71"
     else
       url "#{base_url}/recolo_linux_amd64.tar.gz"
-      sha256 "f07e4b65f344b20f681daae94bf9d72eb913f09d1f2add6f393ff31c39db1ed5"
+      sha256 "7700fa92d1aa921808a6f26207dff3176b96faaad95b664ca0a50af826546dc9"
     end
   end
 
